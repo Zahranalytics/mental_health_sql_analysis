@@ -1,0 +1,37 @@
+#Does Studying Abroad Affect Student Mental Health? (SQL Analysis)
+
+This project was completed in DataCamp DataLab to explore whether studying abroad affects university students’ mental health.  
+The analysis uses PostgreSQL to investigate the relationships between depression, social connectedness, acculturative stress, and length of stay among international students.
+
+
+
+## Research Background
+
+Previous studies suggest:
+- International students face a higher risk of mental health difficulties than domestic peers.
+- Social connectedness reduces depression risk.
+- Acculturative stress (stress from adapting to a new culture) increases depression risk.
+
+This SQL project explores these ideas using DataCamp’s dataset.
+
+
+## Insights Summary
+- International students reported higher average depression scores.
+- Higher acculturative stress correlated with higher depression.
+- Greater social connectedness correlated with lower depression.
+- Longer stays tended to reduce acculturative stress and depression.
+
+These results are consistent with findings from the 2019 study conducted by the Japanese international university.
+
+# Tools Used
+- DataCamp DataLab
+- PostgreSQL
+- GitHub 
+YOUR NAME
+📧 your.email@example.com
+
+🌐 GitHub
+
+📜 License
+
+This project is for educational purposes only and uses a sample dataset provided by DataCamp.
